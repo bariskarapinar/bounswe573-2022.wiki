@@ -1,3 +1,3 @@
 Welcome to the bounswe573-2022 wiki!
 
-[Assignment: Project Repository Setup](https://github.com/gamebit34/bounswe573-2022/wiki/Assignment:-Project-Repository-Setup)
+### 1. [Assignment: Project Repository Setup](https://github.com/gamebit34/bounswe573-2022/wiki/Assignment:-Project-Repository-Setup)
